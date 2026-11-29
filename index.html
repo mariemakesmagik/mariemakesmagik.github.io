@@ -48,7 +48,7 @@ main{position:relative;z-index:2;max-width:440px;min-height:100dvh;margin:0 auto
 @keyframes glint{0%,100%{background-position:0 0,0 0,0 0,4px 5px,120% 0}50%{background-position:0 0,100% 100%,0 0,4px 5px,-20% 0}}
 .crown{position:absolute;z-index:3;top:-17px;left:50%;translate:-50% 0;width:96px;height:auto}
 .flo{position:absolute;z-index:2;width:22px;pointer-events:none}.f1{top:11px;left:11px}.f2{top:11px;right:11px;scale:-1 1}.f3{bottom:11px;left:11px;scale:1 -1}.f4{bottom:11px;right:11px;scale:-1 -1}
-.inner{position:relative;height:100%;border-radius:11px;padding:8px 8px 5px;background:linear-gradient(180deg,#c3ddf8 0,#dfe8fb 30%,#e9e5f8 52%,#f8dcea 64%,#f4cde0 100%);box-shadow:0 0 0 2px #c99543,0 0 0 4px #fff6e4,0 0 0 5px #b8893a,0 0 6px 5px rgba(90,50,40,.25),inset 0 1px 0 #fff,inset 0 -2px 4px rgba(150,100,140,.15);overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:6px}
+.inner{position:relative;height:100%;border-radius:11px;padding:8px 8px 5px;background:linear-gradient(180deg,#46528f 0,#56629f 18%,#8c90c9 40%,#c9b9e2 54%,#f8dcea 64%,#f4cde0 100%);box-shadow:0 0 0 2px #c99543,0 0 0 4px #fff6e4,0 0 0 5px #b8893a,0 0 6px 5px rgba(90,50,40,.25),inset 0 1px 0 #fff,inset 0 -2px 4px rgba(150,100,140,.15);overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:6px}
 .bar,.art,.type,.rules,.credit{position:relative;z-index:1}
 .bun{position:absolute;z-index:4;width:84px;left:4px;top:-50px;transform-origin:50% 100%;animation:snooze 4.5s ease-in-out infinite}
 @keyframes snooze{0%,100%{scale:1 1}50%{scale:1.015 .985}}
@@ -200,7 +200,7 @@ body.still .bar h1,body.still .inner::after{animation:none}
       <div class="art">
         <svg class="scene" viewBox="0 0 300 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs>
-            <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9e2fa"/><stop offset=".65" stop-color="#e6ecfb"/><stop offset="1" stop-color="#f9eef7"/></linearGradient>
+            <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#56629f"/><stop offset=".6" stop-color="#8c90c9"/><stop offset="1" stop-color="#c9b9e2"/></linearGradient>
             <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2d6f3"/><stop offset="1" stop-color="#eee6f6"/></linearGradient>
             <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff1d9"/><stop offset="1" stop-color="#c4e2c2"/></linearGradient>
             <linearGradient id="hp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fce6f0"/><stop offset="1" stop-color="#f6cfe1"/></linearGradient>
@@ -211,7 +211,7 @@ body.still .bar h1,body.still .inner::after{animation:none}
           <rect width="300" height="210" fill="url(#skyg)"/>
           <circle cx="48" cy="36" r="30" fill="url(#glow)"/>
           <mask id="cres"><circle cx="46" cy="38" r="15" fill="#fff"/><circle cx="53" cy="33" r="13.5" fill="#000"/></mask><circle cx="46" cy="38" r="15" fill="#f6e2b0" mask="url(#cres)"/>
-          <g fill="#fff" opacity=".9"><path d="M92 52c-6 0-8-7-2-9 1-6 9-7 12-2 5-3 11 1 9 6 5 1 4 6-1 6z"/><path d="M196 34c-5 0-6-6-1-7 1-5 8-6 10-2 4-2 9 1 8 5 4 1 3 5-1 5z" opacity=".8"/></g>
+          <g fill="#fff" opacity=".55"><path d="M92 52c-6 0-8-7-2-9 1-6 9-7 12-2 5-3 11 1 9 6 5 1 4 6-1 6z"/><path d="M196 34c-5 0-6-6-1-7 1-5 8-6 10-2 4-2 9 1 8 5 4 1 3 5-1 5z" opacity=".8"/></g>
           <use href="#spark" x="122" y="18" width="11" height="11"/><use href="#spark" x="16" y="74" width="8" height="8"/><use href="#spark" x="150" y="62" width="7" height="7"/>
           <path d="M-5 124C30 104 70 102 112 112s78 0 118-12 60 4 75 10V215H-5z" fill="url(#hl)"/>
           <g fill="#cde6c8"><circle cx="128" cy="106" r="6"/><circle cx="137" cy="104" r="7.5"/><circle cx="146" cy="107" r="5.5"/><circle cx="104" cy="110" r="5"/></g>
