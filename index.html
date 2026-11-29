@@ -8,14 +8,14 @@
 <meta property="og:title" content="mariemakesmagik ✨">
 <meta property="og:description" content="MTG but Girlypop 💅 Your new Magic bestie">
 <meta property="og:image" content="https://mariemakesmagik.com/marie.jpg">
-<meta name="theme-color" content="#b79fb7">
+<meta name="theme-color" content="#d6c0d8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;
-  --sky1:#b79fb7;--sky2:#d9c0d4;--sky3:#f2dbe8;
+  --sky1:#d6c0d8;--sky2:#eddbea;--sky3:#fbeef5;
   --ink:#3a1f4a;--ink2:#5f3f74;--berry:#b0246b;
   --pink:#fdeef8;--lilac:#f1e8fe;--lil2:#c8a8e8;--edge:#efc6e0;--gline:#d9b46a;
   --gold:linear-gradient(135deg,#f6e3b4,#d6a64f 35%,#fbedcc 55%,#c99543 80%,#f3dca5)}
@@ -47,7 +47,7 @@ main{position:relative;z-index:2;max-width:440px;min-height:100dvh;margin:0 auto
 @keyframes glint{0%,100%{background-position:0 0,4px 5px,120% 0}50%{background-position:0 0,4px 5px,-20% 0}}
 .crown{position:absolute;z-index:3;top:-17px;left:50%;translate:-50% 0;width:96px;height:auto}
 .flo{position:absolute;z-index:2;width:22px;pointer-events:none}.f1{top:11px;left:11px}.f2{top:11px;right:11px;scale:-1 1}.f3{bottom:11px;left:11px;scale:1 -1}.f4{bottom:11px;right:11px;scale:-1 -1}
-.inner{position:relative;height:100%;border-radius:11px;padding:8px;background:linear-gradient(175deg,#fff 0,var(--pink) 60%,#f3e4f1);box-shadow:0 0 0 2px #c99543,0 0 0 4px #fff6e4,0 0 0 5px #b8893a;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto auto auto;gap:6px}
+.inner{position:relative;height:100%;border-radius:11px;padding:8px;background:linear-gradient(175deg,#fff 0,var(--pink) 60%,#f3e4f1);box-shadow:0 0 0 2px #c99543,0 0 0 4px #fff6e4,0 0 0 5px #b8893a;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:6px}
 .bar,.art,.type,.rules,.credit{position:relative;z-index:1}
 .bun{position:absolute;z-index:4;width:78px;left:2px;top:-52px;transform-origin:50% 100%;animation:snooze 4.5s ease-in-out infinite}
 @keyframes snooze{0%,100%{scale:1 1}50%{scale:1.02 .98}}
@@ -57,17 +57,20 @@ main{position:relative;z-index:2;max-width:440px;min-height:100dvh;margin:0 auto
 .orb{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;border:1.5px solid #8a6a2a}
 .ow{background:#fffdf8;color:#a7782f;box-shadow:inset 0 -2px 0 rgba(58,31,74,.12)}
 .ob{background:#241a2b;color:#f6eef6;box-shadow:inset 0 -2px 0 rgba(0,0,0,.35)}
-.art{border-radius:8px;overflow:hidden;border:3px solid var(--gline);background:var(--lilac)}
-.art img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.art{position:relative;min-height:0;border-radius:8px;overflow:hidden;border:3px solid var(--gline);background:#f6e6f3}
+.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pol{position:absolute;right:7%;top:9%;height:56%;aspect-ratio:.82;display:flex;background:#fff;padding:4px 4px 13px;border-radius:2px;rotate:5deg;box-shadow:0 5px 12px rgba(80,40,80,.2)}
+.pol img{flex:1;min-height:0;width:100%;height:auto;object-fit:cover;object-position:50% 40%;display:block}
+.pol::after{content:"";position:absolute;top:-6px;left:50%;translate:-50% 0;rotate:-6deg;width:32px;height:11px;background:rgba(255,195,223,.8);border-radius:2px}
 .type{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:#fff;border:2px solid var(--gline);font:800 13.5px/1.25 Nunito,system-ui,sans-serif;color:var(--ink);white-space:nowrap}
 .gem{flex:none;width:13px;height:13px;rotate:45deg;border-radius:3px;background:var(--gold);border:1.5px solid #a8772f}
 .rules{padding:6px 8px;border-radius:8px;background:rgba(255,255,255,.88);border:2px solid var(--edge);font-size:13.5px;line-height:1.45;white-space:nowrap}
 .flavor{font-style:italic;color:var(--ink2);margin-top:2px}
 .credit{display:flex;justify-content:space-between;gap:6px;padding:0 64px 0 3px;font-size:11px;font-weight:700;color:var(--ink2);white-space:nowrap}
 .pt{position:absolute;z-index:3;right:12px;bottom:7px;background:#fff;border:2px solid var(--gline);border-radius:8px;padding:0 9px;font:800 15px/1.5 Nunito,system-ui,sans-serif}
-.socials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.socials a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:16px;background:rgba(255,255,255,.42);color:var(--ink);font:800 13px Nunito,system-ui,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.75);box-shadow:0 4px 14px rgba(58,31,74,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s,background .15s}
-.socials svg{width:24px;height:24px}
+.socials{display:flex;justify-content:center;gap:16px;padding:2px 0}
+.socials a{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.55);color:var(--ink);text-decoration:none;border:1px solid rgba(255,255,255,.75);box-shadow:0 4px 14px rgba(58,31,74,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s,background .15s}
+.socials svg{width:28px;height:28px}
 .links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .links a{display:block;min-height:48px;padding:10px 16px;border-radius:999px;color:var(--ink);text-decoration:none;text-align:center;font:800 16.5px/1.3 Nunito,system-ui,sans-serif;
   background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.75);box-shadow:0 4px 14px rgba(58,31,74,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s,background .15s}
@@ -80,7 +83,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:10px;fo
 .motion{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.42);color:var(--ink);font:800 14px Nunito,system-ui,sans-serif;cursor:pointer}
 body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body.still .bun{animation:none}
 @media (prefers-reduced-motion:reduce){.ghost,.stk,.card,.card::before,.bun{animation:none}.links a{transition:none}}
-@media (max-width:359px){.links a{font-size:16px}.socials a{font-size:0}.socials svg{width:26px;height:26px}}
+@media (max-width:359px){.links a{font-size:16px}.socials{gap:10px}}
 </style>
 </head>
 <body>
@@ -127,23 +130,53 @@ body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body
         <h1 id="name">mariemakesmagik</h1>
         <span class="cost" role="img" aria-label="Mana cost: one white, one black"><span class="orb ow">☀︎</span><span class="orb ob">☠︎</span></span>
       </div>
-      <div class="art"><img src="marie.jpg" alt="Marie smiling with her chin resting on her hand" width="280" height="280"></div>
+      <div class="art">
+        <svg class="scene" viewBox="0 0 300 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6eafb"/><stop offset="1" stop-color="#f4ecfb"/></linearGradient></defs>
+          <rect width="300" height="210" fill="url(#skyg)"/>
+          <circle cx="46" cy="38" r="15" fill="#f6e2b0"/><circle cx="53" cy="33" r="13.5" fill="#d8ebfb"/>
+          <use href="#spark" x="96" y="20" width="12" height="12"/><use href="#spark" x="20" y="72" width="9" height="9"/><use href="#spark" x="140" y="52" width="8" height="8"/>
+          <path d="M-5 150C40 112 92 108 150 132s110 8 160-18V215H-5z" fill="#d7ecd4" stroke="#b6d7b5" stroke-width="1.5"/>
+          <path d="M-5 178c55-26 110-30 168-12 55 17 95 6 142-10v59H-5z" fill="#f8d9e9" stroke="#efbfd8" stroke-width="1.5"/>
+          <path d="M58 122v-12h9v8" fill="#f2c6d9" stroke="#c97aa3" stroke-width="1.3" stroke-linejoin="round"/><path d="M62 106c-3-4 3-6 0-10M66 104c-2-3 2-5 0-8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M34 151C36 108 120 108 124 151z" fill="#cfe8cc" stroke="#a9d1a8" stroke-width="1.6"/>
+          <circle cx="108" cy="138" r="5" fill="#fff3d6" stroke="#b98ab0" stroke-width="1.3"/><path d="M103 138h10M108 133v10" stroke="#b98ab0" stroke-width=".9"/>
+          <g transform="translate(78 132)"><path d="M-17 16v-12a17 17 0 0 1 34 0v12z" fill="#efd7e6" stroke="#b98ab0" stroke-width="1.6"/><path d="M-11 16v-10a11 11 0 0 1 22 0v10z" fill="#f7c1d9" stroke="#c97aa3" stroke-width="1.4"/><path d="M0-5v21" stroke="#c97aa3" stroke-width="1"/><circle cx="5" cy="7" r="1.6" fill="#f6e2b0" stroke="#9a6f2c" stroke-width=".8"/><circle cx="-19" cy="14" r="3.2" fill="#fff" stroke="#e7a9c8" stroke-width=".8"/><circle cx="20" cy="13" r="2.8" fill="#ffd3e6" stroke="#e7a9c8" stroke-width=".8"/></g>
+          <g transform="translate(120 150)"><rect x="-3" y="0" width="6" height="11" rx="3" fill="#fff" stroke="#c9a0c8" stroke-width="1.2"/><path d="M-11 1c0-9 22-9 22 0z" fill="#f4a3c8" stroke="#c97aa3" stroke-width="1.2"/><circle cx="-4" cy="-3" r="1.4" fill="#fff"/><circle cx="3" cy="-4.5" r="1.2" fill="#fff"/></g>
+          <g transform="translate(36 160) scale(.8)"><rect x="-3" y="0" width="6" height="11" rx="3" fill="#fff" stroke="#c9a0c8" stroke-width="1.2"/><path d="M-11 1c0-9 22-9 22 0z" fill="#d8b9f3" stroke="#a883cf" stroke-width="1.2"/><circle cx="-4" cy="-3" r="1.4" fill="#fff"/></g>
+          <g transform="translate(150 168)">
+            <ellipse cx="0" cy="10" rx="11" ry="9" fill="#fffdf8" stroke="#3a1f4a" stroke-width="1.6"/>
+            <circle cx="0" cy="-2" r="8" fill="#fffdf8" stroke="#3a1f4a" stroke-width="1.6"/>
+            <path d="M-4-8c-3-6-3-13 0-14 3 0 3 7 2 13M4-8c3-6 4-12 1-13-3 0-3 6-3 12" fill="#fffdf8" stroke="#3a1f4a" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M-3-2q1.2 1 2.4 0M1-2q1.2 1 2.4 0" fill="none" stroke="#3a1f4a" stroke-width="1.2" stroke-linecap="round"/>
+            <ellipse cx="-5" cy="1" rx="2" ry="1.2" fill="#ffc3df"/><ellipse cx="5" cy="1" rx="2" ry="1.2" fill="#ffc3df"/>
+          </g>
+          <g fill="#fff" stroke="#e7a9c8" stroke-width=".8">
+            <g transform="translate(18 188)"><circle cx="0" cy="-3.5" r="3"/><circle cx="3.3" cy="-1" r="3"/><circle cx="2" cy="3" r="3"/><circle cx="-2" cy="3" r="3"/><circle cx="-3.3" cy="-1" r="3"/><circle r="2" fill="#f0c56a" stroke="none"/></g>
+            <g transform="translate(196 186) scale(.85)"><circle cx="0" cy="-3.5" r="3"/><circle cx="3.3" cy="-1" r="3"/><circle cx="2" cy="3" r="3"/><circle cx="-2" cy="3" r="3"/><circle cx="-3.3" cy="-1" r="3"/><circle r="2" fill="#f0c56a" stroke="none"/></g>
+            <g transform="translate(262 192)"><circle cx="0" cy="-3.5" r="3" fill="#ffd3e6"/><circle cx="3.3" cy="-1" r="3" fill="#ffd3e6"/><circle cx="2" cy="3" r="3" fill="#ffd3e6"/><circle cx="-2" cy="3" r="3" fill="#ffd3e6"/><circle cx="-3.3" cy="-1" r="3" fill="#ffd3e6"/><circle r="2" fill="#f0c56a" stroke="none"/></g>
+            <g transform="translate(104 196) scale(.7)"><circle cx="0" cy="-3.5" r="3" fill="#ead9ff"/><circle cx="3.3" cy="-1" r="3" fill="#ead9ff"/><circle cx="2" cy="3" r="3" fill="#ead9ff"/><circle cx="-2" cy="3" r="3" fill="#ead9ff"/><circle cx="-3.3" cy="-1" r="3" fill="#ead9ff"/><circle r="2" fill="#f0c56a" stroke="none"/></g>
+          </g>
+          <path d="M226 190v-8m4 9v-11m4 10v-7M58 196v-7m4 8v-10" stroke="#8fc79a" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <div class="pol"><img src="marie.jpg" alt="Small polaroid of Marie smiling with her chin resting on her hand" width="320" height="320"></div>
+      </div>
       <p class="type">Legendary Creature — Rabbit <span class="gem" aria-hidden="true"></span></p>
       <div class="rules">
         <p>💅 MTG but Girlypop 💅</p>
         <p>🎀 Lore, chaos &amp; excessive yapping</p>
         <p class="flavor">✨ Your new Magic bestie</p>
       </div>
-      <p class="credit"><span>001/001 M · MMM</span><span>✦ Illus. Marie</span></p>
+      <p class="credit"><span>✦ Illus. Marie</span></p>
     </div>
     <span class="pt" aria-label="Power and toughness: 11/11">11/11</span>
   </article>
 
   <nav class="socials" aria-label="Social media">
-    <a href="https://www.tiktok.com/@mariemakesmagik" aria-label="TikTok, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 3c.4 2.4 1.9 4 4.5 4.3v3.2c-1.7 0-3.2-.5-4.5-1.4V15a6 6 0 1 1-6-6h.5v3.3A2.8 2.8 0 1 0 12.8 15V3H16z"/></svg>TikTok</a>
-    <a href="https://instagram.com/mariemakesmagik" aria-label="Instagram, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Insta</a>
-    <a href="https://www.youtube.com/@mariemakesmagik" aria-label="YouTube, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4.5" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>YouTube</a>
-    <a href="https://www.twitch.tv/mariemakesmagik" aria-label="Twitch, mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3 3 7v12h5v3h3l3-3h4l4-4V3H5zm15 11-3 3h-4l-3 3v-3H6V5h14v9zM11 8h2v5h-2zm5 0h2v5h-2z"/></svg>Twitch</a>
+    <a href="https://www.tiktok.com/@mariemakesmagik" aria-label="TikTok, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25f4ee" d="M15.4 2.6c.4 2.4 1.9 4 4.5 4.3v3.2c-1.7 0-3.2-.5-4.5-1.4v5.9a6 6 0 1 1-6-6h.5v3.3a2.8 2.8 0 1 0 2.4 2.7V2.6h3.1z"/><path fill="#fe2c55" d="M16.6 3.4c.4 2.4 1.9 4 4.5 4.3v3.2c-1.7 0-3.2-.5-4.5-1.4v5.9a6 6 0 1 1-6-6h.5v3.3a2.8 2.8 0 1 0 2.4 2.7V3.4h3.1z"/><path fill="#111" d="M16 3c.4 2.4 1.9 4 4.5 4.3v3.2c-1.7 0-3.2-.5-4.5-1.4V15a6 6 0 1 1-6-6h.5v3.3A2.8 2.8 0 1 0 12.8 15V3H16z"/></svg></a>
+    <a href="https://instagram.com/mariemakesmagik" aria-label="Instagram, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#fff"/></svg></a>
+    <a href="https://www.youtube.com/@mariemakesmagik" aria-label="YouTube, at mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14.5" rx="4.5" fill="#ff0033"/><path d="M10 9.2l5.2 3-5.2 3z" fill="#fff"/></svg></a>
+    <a href="https://www.twitch.tv/mariemakesmagik" aria-label="Twitch, mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#9146ff" d="M5 3 3 7v12h5v3h3l3-3h4l4-4V3H5zm15 11-3 3h-4l-3 3v-3H6V5h14v9z"/><path fill="#9146ff" d="M11 8h2v5h-2zm5 0h2v5h-2z"/><path fill="#fff" d="M6 5h14v9l-3 3h-4l-3 3v-3H6z" opacity="0"/></svg></a>
   </nav>
 
   <h2 class="sr" id="links-h">Links</h2>
