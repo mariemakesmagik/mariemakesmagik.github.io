@@ -8,103 +8,94 @@
 <meta property="og:title" content="mariemakesmagik ✨">
 <meta property="og:description" content="MTG but Girlypop 💅 Your new Magic bestie">
 <meta property="og:image" content="https://mariemakesmagik.com/marie.jpg">
-<meta name="theme-color" content="#e4dafc">
+<meta name="theme-color" content="#f1e4ff">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sleepover-at-midnight girlypop, spooky-cute, readable by everyone
-   IDEA: her page IS a pastel holo-foil Orzhov commander card; each link is an ability you can activate
-   PICTURE: foil card with title bar, two mana orbs, art box, type line, rules + flavor text, P/T box; holo spirit ghosts drift around
-   COLOUR and TYPE: pearl white + pastel plum (Orzhov), lilac→pink sky, holo shimmer; Fredoka + Quicksand; deep plum ink for contrast
-   LAYOUT: everything on one phone screen: commander card, a row of four social buttons, five ability rows, credit line */
 :root{color-scheme:light;
-  --sky1:#e4dafc;--sky2:#f3e8fd;--sky3:#ffe8f3;
-  --ink:#33203f;--ink2:#58406a;--berry:#a51d60;
-  --pearl:#fffaf0;--pearl2:#f6ecd6;--plum:#d9c6f0;--plum2:#b99ad9;--edge:#e7cdea;
-  --holo:linear-gradient(115deg,#ffd6ec,#d6e4ff 25%,#d9fff0 45%,#fff3c4 65%,#e8d6ff 85%,#ffd6ec)}
+  --sky1:#efe3ff;--sky2:#fbe6f6;--sky3:#ffe9f4;
+  --ink:#3a1f4a;--ink2:#5f3f74;--berry:#b0246b;
+  --pink:#fdeef8;--lilac:#f1e8fe;--lil2:#c8a8e8;--edge:#efc6e0;--gline:#d9b46a;
+  --gold:linear-gradient(135deg,#f6e3b4,#d6a64f 35%,#fbedcc 55%,#c99543 80%,#f3dca5);
+  --sheen:linear-gradient(115deg,#ffd6ec,#e6d6ff 30%,#ffe4f2 55%,#ddd0ff 80%,#ffd6ec)}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100dvh;color:var(--ink);font:600 17px/1.45 Quicksand,system-ui,-apple-system,sans-serif;background:var(--sky3);overflow-x:clip;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--sky1),var(--sky2) 45%,var(--sky3))}
+body{margin:0;min-height:100dvh;color:var(--ink);font:600 17px/1.45 Nunito,system-ui,-apple-system,sans-serif;background:var(--sky3);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--sky1),var(--sky2) 50%,var(--sky3))}
+p{margin:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:12px;top:-70px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;z-index:10;font-weight:700}
 .skip:focus{top:12px}
 #sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .deco{position:fixed;pointer-events:none;z-index:1}
-.moon{top:10px;left:clamp(10px,5vw,90px);width:44px;height:44px;border-radius:50%;box-shadow:-10px 6px 0 0 #fff1b8;transform:rotate(-15deg);filter:drop-shadow(0 0 12px rgba(255,236,170,.9))}
-/* holo ghosts */
-.ghost{width:48px;animation:float 7s ease-in-out infinite,holo 6s linear infinite;filter:drop-shadow(0 0 8px rgba(214,196,255,.9)) drop-shadow(0 4px 8px rgba(51,32,63,.15))}
-.g1{right:max(2vw,calc(50% - 236px));top:2px;width:44px;z-index:3}.g2{right:1vw;top:46vh;width:40px;animation-delay:-2.5s,-2s}.g3{left:1vw;bottom:10vh;width:36px;animation-delay:-4s,-4s}
+.moon{top:10px;left:clamp(10px,5vw,90px);width:42px;height:42px;border-radius:50%;box-shadow:-10px 6px 0 0 #f3dca5;transform:rotate(-15deg);filter:drop-shadow(0 0 12px rgba(243,220,165,.9))}
+.ghost{width:46px;animation:float 7s ease-in-out infinite,shimmer 5s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(233,200,255,.95))}
+.g1{right:max(2vw,calc(50% - 230px));top:4px;width:42px;z-index:3}.g2{right:1vw;top:50vh;width:38px;animation-delay:-2.5s,-2s}.g3{left:1vw;bottom:12vh;width:34px;animation-delay:-4s,-4s}
 @keyframes float{0%,100%{translate:0 0;rotate:-5deg}50%{translate:8px -16px;rotate:6deg}}
-@keyframes holo{to{filter:hue-rotate(360deg) drop-shadow(0 0 8px rgba(214,196,255,.9))}}
-.fcard{width:30px;height:42px;border-radius:5px;border:2px solid #fff;background:var(--holo);background-size:300% 300%;box-shadow:0 4px 10px rgba(51,32,63,.18);opacity:.8;animation:drift 11s ease-in-out infinite,foil 5s linear infinite}
-.c1{right:4vw;top:26vh;rotate:14deg}.c2{left:3vw;top:60vh;rotate:-12deg;animation-delay:-4s}
+@keyframes shimmer{0%,100%{filter:hue-rotate(-18deg) drop-shadow(0 0 8px rgba(233,200,255,.95))}50%{filter:hue-rotate(18deg) drop-shadow(0 0 12px rgba(255,214,236,.95))}}
+.fcard{width:30px;height:42px;border-radius:5px;border:2px solid #f3dca5;background:var(--sheen);background-size:300% 300%;box-shadow:0 4px 10px rgba(58,31,74,.15);opacity:.85;animation:drift 11s ease-in-out infinite,foil 5s linear infinite}
+.c1{left:3vw;top:30vh;rotate:-12deg}.c2{right:3vw;top:72vh;rotate:14deg;animation-delay:-4s}
 @keyframes drift{0%,100%{translate:0 0}50%{translate:-6px -18px}}
 @keyframes foil{to{background-position:300% 0}}
-main{position:relative;z-index:2;max-width:460px;min-height:100dvh;margin:0 auto;padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center;gap:12px}
-/* the commander card */
-.card{position:relative;border-radius:22px;padding:9px;background:linear-gradient(160deg,#2f2238,#5a4168);box-shadow:0 12px 30px rgba(51,32,63,.28)}
-.inner{position:relative;border-radius:15px;padding:8px;background:linear-gradient(170deg,var(--pearl),var(--pearl2));overflow:hidden}
-.inner::after{content:"";position:absolute;inset:0;background:var(--holo);background-size:300% 300%;mix-blend-mode:multiply;opacity:.28;pointer-events:none;animation:foil 7s linear infinite}
-.bar{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:999px;background:#fff;border:2px solid var(--plum2)}
-.bar h1{margin:0;font:700 clamp(19px,5.6vw,24px)/1.1 Fredoka,Quicksand,sans-serif;white-space:nowrap}
-.cost{display:flex;gap:4px;flex:none}
-.orb{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 13px Fredoka,sans-serif;color:var(--ink);border:2px solid rgba(51,32,63,.35);box-shadow:inset -3px -3px 0 rgba(255,255,255,.65)}
-.ow{background:radial-gradient(circle at 35% 30%,#fff,#fbefc8)}.ob{background:radial-gradient(circle at 35% 30%,#efe4fb,#b99ad9)}
-.body{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr;gap:10px;margin-top:8px}
-.art{position:relative;width:104px;height:120px;border-radius:12px;overflow:hidden;border:2px solid var(--plum2);background:linear-gradient(160deg,var(--plum),#ffd6ea)}
-.art img{width:100%;height:100%;object-fit:cover;display:block}
-.text{display:flex;flex-direction:column;gap:6px}
-.type{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:4px 9px;border-radius:10px;background:#fff;border:2px solid var(--plum2);font:700 14px/1.2 Fredoka,sans-serif;color:var(--ink2)}
-.gem{flex:none;width:14px;height:14px;rotate:45deg;border-radius:3px;background:var(--holo);background-size:300% 300%;border:1.5px solid var(--ink2);animation:foil 4s linear infinite}
-.rules{padding:6px 9px;border-radius:10px;background:rgba(255,255,255,.75);font-size:14.5px;line-height:1.35}
-.rules p{margin:0}
-.rules b{font-family:Fredoka,sans-serif}
-.flavor{margin-top:4px!important;font-style:italic;color:var(--ink2)}
-.pt{position:absolute;z-index:2;right:12px;bottom:-4px;background:#fff;border:2px solid var(--plum2);border-radius:10px;padding:0 10px;font:700 15px/1.6 Fredoka,sans-serif}
-.credit{position:relative;z-index:1;margin:8px 4px 0;font-size:12px;color:var(--ink2)}
-/* socials row */
+main{position:relative;z-index:2;max-width:440px;min-height:100dvh;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 14px max(10px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center;gap:8px}
+.card{position:relative;align-self:center;width:min(100%,max(286px,calc((100dvh - 440px) * .716)));aspect-ratio:63/88;border-radius:18px;padding:8px;background:var(--gold);box-shadow:0 14px 30px rgba(176,36,107,.2)}
+.card::before{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;
+  background:radial-gradient(#fff 1px,transparent 1.6px) 0 0/9px 9px,radial-gradient(#fff4d6 1px,transparent 1.6px) 4px 5px/12px 12px;opacity:.75}
+.crown{position:absolute;z-index:3;top:-13px;left:50%;translate:-50% 0;padding:1px 14px;border-radius:999px 999px 8px 8px;background:var(--gold);border:2px solid #fff;color:#7a5520;font-size:13px;letter-spacing:3px;box-shadow:0 3px 8px rgba(176,36,107,.2)}
+.inner{position:relative;height:100%;border-radius:12px;padding:7px;background:linear-gradient(170deg,#fff,var(--pink) 55%,var(--lilac));overflow:hidden;display:grid;grid-template-rows:auto 1fr auto auto auto;gap:6px}
+.inner::after{content:"";position:absolute;inset:0;background:var(--sheen);background-size:300% 300%;opacity:.35;mix-blend-mode:multiply;pointer-events:none;animation:foil 7s linear infinite}
+.bar,.art,.type,.rules,.credit{position:relative;z-index:1}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px 4px 11px;border-radius:999px;background:#fff;border:2px solid var(--gline)}
+.bar h1{margin:0;font:800 clamp(17px,4.9vw,20px)/1.15 Nunito,system-ui,sans-serif;white-space:nowrap}
+.cost{display:flex;gap:3px;flex:none}
+.orb{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;border:2px solid #d6a64f}
+.ow{background:radial-gradient(circle at 35% 30%,#fff,#f5ecff);color:#c99543}
+.ob{background:radial-gradient(circle at 35% 30%,#5a4668,#1c1322);color:#fff}
+.art{border-radius:8px;overflow:hidden;border:3px solid var(--gline);background:var(--lilac)}
+.art img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.type{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:#fff;border:2px solid var(--gline);font:800 13.5px/1.25 Nunito,system-ui,sans-serif;color:var(--ink);white-space:nowrap}
+.gem{flex:none;width:13px;height:13px;rotate:45deg;border-radius:3px;background:var(--gold);border:1.5px solid #a8772f}
+.rules{padding:6px 8px;border-radius:8px;background:rgba(255,255,255,.88);border:2px solid var(--edge);font-size:13.5px;line-height:1.45;white-space:nowrap}
+.flavor{font-style:italic;color:var(--ink2);margin-top:2px}
+.credit{display:flex;justify-content:space-between;gap:6px;padding:0 64px 0 3px;font-size:11px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.pt{position:absolute;z-index:3;right:12px;bottom:7px;background:#fff;border:2px solid var(--gline);border-radius:8px;padding:0 9px;font:800 15px/1.5 Nunito,system-ui,sans-serif}
 .socials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.socials a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;border-radius:16px;background:#fff;color:var(--berry);font:700 13px Fredoka,sans-serif;text-decoration:none;border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge)}
+.socials a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;border-radius:16px;background:#fff;color:var(--berry);font:800 13px Nunito,system-ui,sans-serif;text-decoration:none;border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge)}
 .socials svg{width:24px;height:24px}
-/* abilities */
-.abilities{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.abilities a{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 14px;border-radius:16px;color:var(--ink);text-decoration:none;
-  border:2px solid #fff;box-shadow:0 0 0 2px var(--plum2),0 6px 14px rgba(51,32,63,.1);transition:transform .15s}
-.abilities li:nth-child(odd) a{background:var(--pearl)}
-.abilities li:nth-child(even) a{background:#efe5fb}
-.abilities .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:19px;background:#fff;border:2px solid var(--plum2)}
-.abilities .t{font:700 17px/1.2 Fredoka,sans-serif}
-.abilities .t i{font-style:normal;color:var(--berry)}
-.abilities small{display:block;font:600 14px/1.25 Quicksand,sans-serif;color:var(--ink2);overflow-wrap:anywhere}
+.links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.links a{display:block;min-height:50px;padding:11px 16px;border-radius:16px;color:var(--ink);text-decoration:none;text-align:center;font:800 17px/1.3 Nunito,system-ui,sans-serif;
+  border:2px solid #fff;box-shadow:0 0 0 2px var(--lil2),0 6px 14px rgba(58,31,74,.08);transition:transform .15s}
+.links li:nth-child(odd) a{background:#fff}
+.links li:nth-child(even) a{background:var(--pink)}
+.links small{display:block;margin-top:1px;font:700 14px/1.25 Nunito,system-ui,sans-serif;color:var(--ink2)}
 a:focus-visible,button:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
-@media (hover:hover){.abilities a:hover,.socials a:hover{transform:translateY(-2px)}}
-.abilities a:active,.socials a:active{transform:scale(.98)}
+@media (hover:hover){.links a:hover,.socials a:hover{transform:translateY(-2px)}}
+.links a:active,.socials a:active{transform:scale(.98)}
 footer{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--ink2)}
-.motion{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--edge);background:#fff;color:var(--ink);font:700 14px Fredoka,sans-serif;cursor:pointer}
-body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{animation:none}
-@media (prefers-reduced-motion:reduce){.ghost,.fcard,.gem,.inner::after{animation:none}.abilities a{transition:none}}
-@media (max-width:350px){.art{width:84px;height:100px}.bar h1{font-size:18px}.socials a{font-size:0}.socials svg{width:26px;height:26px}}
+.motion{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--edge);background:#fff;color:var(--ink);font:800 14px Nunito,system-ui,sans-serif;cursor:pointer}
+body.still .ghost,body.still .fcard,body.still .inner::after{animation:none}
+@media (prefers-reduced-motion:reduce){.ghost,.fcard,.inner::after{animation:none}.links a{transition:none}}
+@media (max-width:359px){.links a{font-size:16px}.socials a{font-size:0}.socials svg{width:26px;height:26px}}
 </style>
 </head>
 <body>
-<a class="skip" href="#abilities">Skip to links</a>
+<a class="skip" href="#links">Skip to links</a>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="deco moon" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffe0f1"/><stop offset=".3" stop-color="#dfe8ff"/><stop offset=".55" stop-color="#e2fff3"/><stop offset=".8" stop-color="#fff5d1"/><stop offset="1" stop-color="#ead9ff"/>
+      <stop offset="0" stop-color="#ffe0f1"/><stop offset=".35" stop-color="#ecdcff"/><stop offset=".6" stop-color="#fbe9cf"/><stop offset=".8" stop-color="#ffe0f1"/><stop offset="1" stop-color="#e4d3ff"/>
     </linearGradient>
     <symbol id="ghost" viewBox="0 0 64 72">
       <path d="M32 4C17 4 8 15 8 30v34l7-6 7 6 6-6 4 6 4-6 6 6 7-6 7 6V30C56 15 47 4 32 4z" fill="url(#hg)" stroke="#fff" stroke-width="2"/>
       <path d="M20 14c3-4 8-6 12-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9"/>
-      <ellipse cx="24" cy="30" rx="4" ry="5.5" fill="#33203f"/><ellipse cx="40" cy="30" rx="4" ry="5.5" fill="#33203f"/>
+      <ellipse cx="24" cy="30" rx="4" ry="5.5" fill="#3a1f4a"/><ellipse cx="40" cy="30" rx="4" ry="5.5" fill="#3a1f4a"/>
       <circle cx="25.4" cy="28" r="1.4" fill="#fff"/><circle cx="41.4" cy="28" r="1.4" fill="#fff"/>
       <ellipse cx="18" cy="38" rx="4" ry="2.4" fill="#ffb3d6"/><ellipse cx="46" cy="38" rx="4" ry="2.4" fill="#ffb3d6"/>
-      <path d="M28 38q4 4 8 0" stroke="#33203f" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <path d="M28 38q4 4 8 0" stroke="#3a1f4a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
     </symbol>
   </defs>
 </svg>
@@ -116,26 +107,22 @@ body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{ani
 
 <main>
   <article class="card" aria-labelledby="name">
+    <span class="crown" aria-hidden="true">✦✦✦</span>
     <div class="inner">
       <div class="bar">
         <h1 id="name">mariemakesmagik</h1>
-        <span class="cost" role="img" aria-label="Mana cost: one white, one black"><span class="orb ow">W</span><span class="orb ob">B</span></span>
+        <span class="cost" role="img" aria-label="Mana cost: one white, one black"><span class="orb ow">☀︎</span><span class="orb ob">☠︎</span></span>
       </div>
-      <div class="body">
-        <div class="art"><img src="marie.jpg" alt="Marie smiling with her chin resting on her hand" width="104" height="120"></div>
-        <div class="text">
-          <p class="type">Legendary Creature — Spirit Girlypop <span class="gem" aria-hidden="true"></span></p>
-          <div class="rules">
-            <p><b>Flying, lifelink</b></p>
-            <p>💅 MTG but Girlypop</p>
-            <p>🎀 Lore, chaos &amp; excessive yapping</p>
-            <p class="flavor">“Your new Magic bestie.”</p>
-          </div>
-        </div>
+      <div class="art"><img src="marie.jpg" alt="Marie smiling with her chin resting on her hand" width="280" height="280"></div>
+      <p class="type">Legendary Creature — Spirit <span class="gem" aria-hidden="true"></span></p>
+      <div class="rules">
+        <p>💅 MTG but Girlypop 💅</p>
+        <p>🎀 Lore, chaos &amp; excessive yapping</p>
+        <p class="flavor">✨ Your new Magic bestie</p>
       </div>
-      <p class="credit">✦ Illus. Marie · MMM · Mythic</p>
+      <p class="credit"><span>001/001 M · MMM</span><span>✦ Illus. Marie</span></p>
     </div>
-    <span class="pt" aria-label="Power and toughness: infinity over infinity">∞/∞</span>
+    <span class="pt" aria-label="Power and toughness: 11/11">11/11</span>
   </article>
 
   <nav class="socials" aria-label="Social media">
@@ -145,13 +132,12 @@ body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{ani
     <a href="https://www.twitch.tv/mariemakesmagik" aria-label="Twitch, mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3 3 7v12h5v3h3l3-3h4l4-4V3H5zm15 11-3 3h-4l-3 3v-3H6V5h14v9zM11 8h2v5h-2zm5 0h2v5h-2z"/></svg>Twitch</a>
   </nav>
 
-  <h2 class="sr" id="ab-h">Links</h2>
-  <ul class="abilities" id="abilities" aria-labelledby="ab-h">
-    <li><a href="https://www.twitch.tv/mariemakesmagik"><span class="ic" aria-hidden="true">🎮</span><span class="t"><i>Tap:</i> Watch me live on Twitch</span></a></li>
-    <li><a href="https://moxfield.com/users/mariemakesmagik"><span class="ic" aria-hidden="true">🃏</span><span class="t"><i>Cast:</i> Questionable decklists</span></a></li>
-    <li><a href="https://beacons.ai/mariemakesmagik/mediakit"><span class="ic" aria-hidden="true">💌</span><span class="t"><i>Partner with:</i> Media kit &amp; collabs</span></a></li>
-    <li><a href="https://throne.com/mariemakesmagik"><span class="ic" aria-hidden="true">🎀</span><span class="t"><i>Tribute:</i> Send a little magik</span></a></li>
-    <li><a href="mailto:mariemakesmagik@gmail.com"><span class="ic" aria-hidden="true">🔮</span><span><span class="t"><i>Summon:</i> Business inquiries</span><small>mariemakesmagik@gmail.com</small></span></a></li>
+  <h2 class="sr" id="links-h">Links</h2>
+  <ul class="links" id="links" aria-labelledby="links-h">
+    <li><a href="https://moxfield.com/users/mariemakesmagik">Questionable Decklists</a></li>
+    <li><a href="https://throne.com/mariemakesmagik">🎀 Send a Little Magik | Throne</a></li>
+    <li><a href="https://beacons.ai/mariemakesmagik/mediakit">💌 Media Kit &amp; Partnerships</a></li>
+    <li><a href="mailto:mariemakesmagik@gmail.com">🔮 Summon Me | Business Inquiries<small>mariemakesmagik@gmail.com</small></a></li>
   </ul>
 
   <footer><span>⋆｡˚☾ © <span id="yr">2026</span> mariemakesmagik</span>
@@ -164,20 +150,20 @@ body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{ani
   const c = document.getElementById('sky'), x = c.getContext('2d');
   const btn = document.getElementById('motion');
   let still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const starCols = ['#e8b94a','#a98ae6','#ff8fc0','#9bb8f0'];
-  const glitterCols = ['#e8b94a','#ff9cc8','#b9a2f0','#8fc3ff','#9fdcb0'];
+  const starCols = ['#d6a64f','#e9c37a','#c9a0f0','#ff9cc8','#ffffff'];
+  const glitterCols = ['#e6bd62','#f7dc96','#d6a64f','#ff9cc8','#ffc2df','#d9b8ff','#ffffff'];
   let W, H, dpr, stars = [], glitter = [], raf = 0;
   const rnd = (a, b) => a + Math.random() * (b - a);
   function newG(any) {
-    return {x: rnd(0, W), y: any ? rnd(0, H) : -10, vy: rnd(.25, .7), vx: rnd(-.2, .2), r: rnd(1.2, 2.4), a: rnd(0, 6.28), col: glitterCols[Math.random() * glitterCols.length | 0]};
+    return {x: rnd(0, W), y: any ? rnd(0, H) : -10, vy: rnd(.3, .8), vx: rnd(-.2, .2), r: rnd(1.2, 2.8), a: rnd(0, 6.28), col: glitterCols[Math.random() * glitterCols.length | 0]};
   }
   function size() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = c.clientWidth; H = c.clientHeight;
     c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(W * H / 10000);
-    stars = Array.from({length: n}, () => ({x: rnd(0, W), y: rnd(0, H), r: rnd(1.2, 2.3), p: rnd(0, 6.28), s: rnd(.6, 1.6), col: starCols[Math.random() * starCols.length | 0]}));
-    glitter = Array.from({length: Math.round(n / 2)}, () => newG(true));
+    const n = Math.round(W * H / 9000);
+    stars = Array.from({length: n}, () => ({x: rnd(0, W), y: rnd(0, H), r: rnd(1.2, 2.4), p: rnd(0, 6.28), s: rnd(.6, 1.6), col: starCols[Math.random() * starCols.length | 0]}));
+    glitter = Array.from({length: Math.round(n * 1.6)}, () => newG(true));
   }
   function star(px, py, r, col, alpha) {
     x.globalAlpha = alpha; x.fillStyle = col; x.beginPath();
@@ -187,11 +173,11 @@ body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{ani
   }
   function frame(t) {
     x.clearRect(0, 0, W, H);
-    for (const s of stars) star(s.x, s.y, s.r, s.col, still ? .7 : .35 + .55 * Math.abs(Math.sin(s.p + t / 1000 * s.s)));
+    for (const s of stars) star(s.x, s.y, s.r, s.col, still ? .75 : .35 + .6 * Math.abs(Math.sin(s.p + t / 1000 * s.s)));
     for (const g of glitter) {
-      if (!still) { g.y += g.vy; g.x += g.vx + Math.sin(t / 900 + g.a) * .2; g.a += .03; }
+      if (!still) { g.y += g.vy; g.x += g.vx + Math.sin(t / 900 + g.a) * .2; g.a += .04; }
       if (g.y > H + 10) Object.assign(g, newG(false));
-      x.globalAlpha = .5 + .4 * Math.abs(Math.sin(g.a * 2)); x.fillStyle = g.col;
+      x.globalAlpha = .45 + .55 * Math.abs(Math.sin(g.a * 2)); x.fillStyle = g.col;
       x.save(); x.translate(g.x, g.y); x.rotate(g.a); x.fillRect(-g.r, -g.r / 2, g.r * 2, g.r); x.restore();
     }
     x.globalAlpha = 1;
@@ -201,7 +187,8 @@ body.still .ghost,body.still .fcard,body.still .gem,body.still .inner::after{ani
     still = v;
     document.body.classList.toggle('still', v);
     btn.setAttribute('aria-pressed', String(v));
-    btn.textContent = v ? '▶ Sparkles' : '⏸ Sparkles'; btn.setAttribute('aria-label', v ? 'Play sparkle animation' : 'Pause sparkle animation');
+    btn.textContent = v ? '▶ Sparkles' : '⏸ Sparkles';
+    btn.setAttribute('aria-label', v ? 'Play sparkle animation' : 'Pause sparkle animation');
     cancelAnimationFrame(raf); frame(performance.now());
   }
   btn.addEventListener('click', () => setStill(!still));
