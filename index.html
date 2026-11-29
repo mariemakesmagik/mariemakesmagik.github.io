@@ -113,6 +113,28 @@ body.still .bar h1,body.still .inner::after{animation:none}
 .card.tapped{transform:rotate(90deg) scale(.74)}
 .card:focus-visible{outline:4px solid var(--ink);outline-offset:6px}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
+/* deckbox intro */
+.intro{position:fixed;inset:0;z-index:50;cursor:pointer}
+.ibg{position:absolute;inset:0;background:linear-gradient(180deg,var(--sky1),var(--sky2) 50%,var(--sky3))}
+.ibox{position:absolute;z-index:3;left:50%;top:50%;width:200px;height:250px;margin:-90px 0 0 -100px}
+.ihole{position:absolute;z-index:1;left:50%;top:50%;width:190px;margin:-103px 0 0 -95px;height:28px;transform-origin:95px 138px;border-radius:10px 10px 0 0;background:linear-gradient(#a98bc0,#d2bce6);box-shadow:inset 0 7px 12px rgba(60,30,80,.5)}
+.ifront{position:absolute;inset:0;z-index:3;border-radius:10px 10px 16px 16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 20%,transparent 80%,rgba(150,110,180,.14)),linear-gradient(160deg,#fbf4ff,#efe2fa 45%,#fde6f1);border:1.5px solid #b8893a;box-shadow:inset 0 0 0 5px rgba(255,255,255,.7),inset 0 0 0 6.5px rgba(217,180,106,.85),0 7px 0 #dcc6ec,0 8.5px 0 #b8893a,0 26px 40px rgba(70,30,75,.32);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding-top:34px;text-align:center}
+.ifront span{font:700 44px/1 "Dancing Script",cursive;color:#f39ac6;padding:0 12px}
+.ifront small{font:800 11px/1 Nunito,system-ui,sans-serif;letter-spacing:.14em;color:#9a6619}
+.ilid{position:absolute;z-index:4;left:-2.5px;right:-2.5px;top:-26px;height:64px;border-radius:14px 14px 5px 5px;background:linear-gradient(90deg,rgba(255,255,255,.55),transparent 18%,transparent 82%,rgba(150,110,180,.16)),linear-gradient(180deg,#fffaff 0,#f5ebfc 60%,#ecdff7 100%);border:1.5px solid #b8893a;box-shadow:inset 0 2px 0 #fff,inset 0 -5px 0 rgba(217,180,106,.18),0 3px 3px rgba(70,30,75,.18),0 8px 14px rgba(70,30,75,.12);display:flex;justify-content:center;align-items:center}
+.ilid::before{content:"";position:absolute;left:7px;right:7px;top:7px;bottom:9px;border-radius:9px 9px 3px 3px;border:1px solid rgba(217,180,106,.7)}
+.ilid .plq{position:relative;display:flex;gap:6px;padding:3px 9px;border-radius:999px;background:linear-gradient(#fff,#fbf4ff);border:1.5px solid #d9b46a;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.9),0 1px 2px rgba(120,80,30,.2)}
+.iclone{position:fixed;left:0;top:0;z-index:2;margin:0;transform-origin:0 0;pointer-events:none}
+.ifront::before{content:"";position:absolute;inset:7px;border-radius:6px 6px 11px 11px;pointer-events:none;background:radial-gradient(#fff 1px,transparent 1.6px) 0 0/14px 14px,radial-gradient(#f6dfa0 .9px,transparent 1.5px) 7px 7px/14px 14px;opacity:.55}
+.ifront::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 25%,rgba(255,190,230,.45) 40%,rgba(190,225,255,.45) 50%,rgba(255,240,190,.45) 60%,transparent 75%) 0 0/300% 100%;mix-blend-mode:soft-light;animation:holo 3s ease-in-out infinite}
+.ifront span,.ifront small,.ifront svg{position:relative;z-index:1}
+.ifront .fl{position:absolute;width:22px;height:22px}
+.ifront .fl1{top:46px;left:13px}.ifront .fl2{top:46px;right:13px;scale:-1 1}.ifront .fl3{bottom:13px;left:13px;scale:1 -1}.ifront .fl4{bottom:13px;right:13px;scale:-1 -1}
+.ifront .ibun{width:46px;height:auto;margin-bottom:-4px}
+.ifront .rule{width:110px;height:1px;background:linear-gradient(90deg,transparent,#d9b46a,transparent)}
+.ilid i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;line-height:1;border:1.5px solid #8a6a2a}
+.ilid .iw{background:#fffdf8;color:#a7782f}.ilid .ib{background:#241a2b;color:#f6eef6}
+.ifront .notch{position:absolute;z-index:1;top:-1.5px;left:50%;width:38px;height:13px;margin-left:-19px;border-radius:0 0 19px 19px;background:linear-gradient(#b99bd0,#e2d2f0);border:1.5px solid #b8893a;border-top:0;box-shadow:inset 0 3px 5px rgba(60,30,80,.35)}
 </style>
 </head>
 <body>
@@ -313,6 +335,62 @@ body.still .bar h1,body.still .inner::after{animation:none}
   size();
   setStill(still);
 }
+</script>
+<script>
+(function () {
+  var seen = false;
+  try { seen = sessionStorage.getItem('mmm-intro'); } catch (e) {}
+  if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body.animate) return;
+  try { sessionStorage.setItem('mmm-intro', '1'); } catch (e) {}
+  var card = document.querySelector('.card'), main = document.querySelector('main');
+  var r = card.getBoundingClientRect();
+  var ov = document.createElement('div');
+  ov.className = 'intro';
+  ov.setAttribute('aria-hidden', 'true');
+  ov.innerHTML = '<div class="ibg"></div><div class="ihole"></div><div class="ibox"><div class="ifront"><i class="notch"></i><svg class="fl fl1" viewBox="0 0 30 30"><use href="#flour"/></svg><svg class="fl fl2" viewBox="0 0 30 30"><use href="#flour"/></svg><svg class="fl fl3" viewBox="0 0 30 30"><use href="#flour"/></svg><svg class="fl fl4" viewBox="0 0 30 30"><use href="#flour"/></svg><svg class="ibun" viewBox="0 0 48 40"><g stroke="#4a2c5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 22c-3-6-4-15-1-18 2-2 5 1 5 5 0 4-.5 9-1 13M30 22c1-7 3-15 7-17 3-1 4 3 2 7-2 4-5 8-7 11" fill="url(#pearl)"/><path d="M18.5 8c-.5 4 0 8 .8 11M35 8.5c-1.5 3.5-3 7-4.5 10" fill="none" stroke="#f4b6cf" stroke-width="1.8"/><path d="M10 33c0-8 6-13 14-13s14 5 14 13c0 4-6 6-14 6s-14-2-14-6z" fill="url(#pearl)"/><path d="M17.5 30q2 1.6 4 0M26.5 30q2 1.6 4 0" fill="none" stroke-width="1.4"/></g><ellipse cx="15" cy="33.5" rx="2.4" ry="1.4" fill="#ffc3df"/><ellipse cx="33" cy="33.5" rx="2.4" ry="1.4" fill="#ffc3df"/><path d="M31.5 19.5c-3-3-7.2-1.4-6.4 1.5.6 2.2 3.9.9 6.4-1.5zm0 0c2.6-3.4 7.1-2.6 6.8.4-.2 2.2-4.1 1.5-6.8-.4z" fill="#ffb3d6" stroke="#c97aa3" stroke-width=".9" stroke-linejoin="round"/><circle cx="31.5" cy="19.5" r="1.4" fill="#f48fbd"/></svg><span>Marie</span><div class="rule"></div><small>✦ COMMANDER DECK ✦</small></div><div class="ilid"><span class="plq"><i class="iw">☀︎</i><i class="ib">☠︎</i></span></div></div>';
+  var clone = card.cloneNode(true);
+  clone.removeAttribute('tabindex');
+  clone.querySelectorAll('[id]').forEach(function (n) { n.removeAttribute('id'); });
+  clone.classList.add('iclone');
+  clone.style.width = r.width + 'px';
+  ov.appendChild(clone);
+  document.body.appendChild(ov);
+  var box = ov.querySelector('.ibox'), b = box.getBoundingClientRect(), s = 0.55, D = 2700;
+  var x0 = b.left + b.width / 2 - r.width * s / 2, y0 = b.top + 10, y1 = b.top - r.height * s * 0.7;
+  var o = { duration: D, fill: 'both' };
+  var boxKF = [
+    { opacity: 0, transform: 'translateY(40px) scale(.85)' },
+    { opacity: 1, transform: 'none', offset: 0.18 },
+    { opacity: 1, transform: 'none', offset: 0.7 },
+    { opacity: 0, transform: 'translateY(40px) scale(.95)' }
+  ];
+  var anims = [
+    clone.animate([
+      { transform: 'translate(' + x0 + 'px,' + y0 + 'px) scale(' + s + ')' },
+      { transform: 'translate(' + x0 + 'px,' + y0 + 'px) scale(' + s + ')', offset: 0.42, easing: 'cubic-bezier(.3,1.25,.5,1)' },
+      { transform: 'translate(' + x0 + 'px,' + y1 + 'px) rotate(-2deg) scale(' + s + ')', offset: 0.7, easing: 'cubic-bezier(.45,0,.2,1)' },
+      { transform: 'translate(' + r.left + 'px,' + r.top + 'px) scale(1)' }
+    ], o),
+    box.animate(boxKF, o),
+    ov.querySelector('.ihole').animate(boxKF, o),
+    ov.querySelector('.ilid').animate([
+      { transform: 'none', opacity: 1 },
+      { transform: 'none', opacity: 1, offset: 0.22, easing: 'cubic-bezier(.3,0,.3,1)' },
+      { transform: 'translateY(-24px)', opacity: 1, offset: 0.3 },
+      { transform: 'translateY(-30px) rotate(-6deg)', opacity: 1, offset: 0.34, easing: 'cubic-bezier(.4,0,.6,1)' },
+      { transform: 'translate(-80px,-120px) rotate(-28deg)', opacity: 0, offset: 0.46 },
+      { transform: 'translate(-80px,-120px) rotate(-28deg)', opacity: 0 }
+    ], o),
+    ov.querySelector('.ibg').animate([{ opacity: 1 }, { opacity: 1, offset: 0.72 }, { opacity: 0 }], o),
+    main.animate([{ opacity: 0 }, { opacity: 0, offset: 0.72 }, { opacity: 1 }], o)
+  ];
+  function done() {
+    anims.forEach(function (a) { a.cancel(); });
+    ov.remove();
+  }
+  anims[0].finished.then(done, function () {});
+  ov.addEventListener('click', function () { anims.forEach(function (a) { a.finish(); }); });
+})();
 </script>
 </body>
 </html>
