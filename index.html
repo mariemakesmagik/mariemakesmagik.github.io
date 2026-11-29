@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;
   --sky1:#d6c0d8;--sky2:#eddbea;--sky3:#fbeef5;
@@ -62,12 +62,11 @@ main{position:relative;z-index:2;max-width:440px;min-height:100dvh;margin:0 auto
 .art{position:relative;min-height:0;border-radius:8px;overflow:hidden;border:3px solid var(--gline);background:#f6e6f3}
 .art::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:5px;box-shadow:inset 0 2px 7px rgba(60,30,70,.32),inset 0 0 0 1px rgba(255,255,255,.5)}
 .scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.pol{position:absolute;right:7%;top:9%;height:56%;aspect-ratio:.82;display:flex;background:#fff;padding:4px 4px 22px;border-radius:2px;rotate:5deg;box-shadow:0 5px 12px rgba(80,40,80,.2)}
+.pol{position:absolute;right:7%;top:9%;height:56%;aspect-ratio:.82;display:flex;background:#fff;padding:5px 5px 22px;border-radius:2px;rotate:1.5deg;box-shadow:0 1px 2px rgba(80,40,80,.18),0 6px 14px rgba(80,40,80,.16)}
 .pol img{flex:1;min-height:0;width:100%;height:auto;object-fit:cover;object-position:50% 40%;display:block;backface-visibility:hidden}
 .pol::after{content:"";position:absolute;top:-6px;left:50%;translate:-50% 0;rotate:-6deg;width:32px;height:11px;background:rgba(255,195,223,.8);border-radius:2px}
-.cap{position:absolute;left:0;right:0;bottom:0;text-align:center;font:700 20px/22px Caveat,"Bradley Hand","Segoe Print",cursive;background:linear-gradient(100deg,#c2307a 0,#e85aa2 30%,#ff8fc4 45%,#e85aa2 60%,#c2307a 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 .6px rgba(255,170,210,.9));animation:shim 4s linear infinite}
-.cap::after{content:"✦";position:absolute;margin:-2px 0 0 1px;font-size:10px;color:#f0c56a;-webkit-text-fill-color:#f0c56a}
-@keyframes shim{to{background-position:-250% 0}}
+.cap{position:absolute;left:0;right:0;bottom:2px;text-align:center;font:600 15px/18px Fraunces,Georgia,serif;letter-spacing:.01em;color:#8a3f7a}
+.cap::after{content:"✦";margin-left:3px;font-size:9px;vertical-align:3px;color:#d6a64f}
 .type{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:linear-gradient(#fff 40%,#fbeef6);border:2px solid var(--gline);box-shadow:inset 0 -2px 0 rgba(185,137,58,.16),0 2px 3px rgba(80,40,80,.18);font:800 13.5px/1.25 Nunito,system-ui,sans-serif;color:var(--ink);white-space:nowrap}
 .set{flex:none;width:17px;height:17px}
 .rules{padding:6px 8px;border-radius:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M30 6a24 24 0 1 0 17 41A19 19 0 1 1 30 6z' fill='%23c9a0c8' fill-opacity='.16'/%3E%3Cpath d='M42 14c.6 4 2 5.4 6 6-4 .6-5.4 2-6 6-.6-4-2-5.4-6-6 4-.6 5.4-2 6-6z' fill='%23c9a0c8' fill-opacity='.2'/%3E%3C/svg%3E") 50% 50%/auto 88% no-repeat,linear-gradient(#fffdfe,#fdf3f9);border:2px solid var(--edge);box-shadow:inset 0 1px 4px rgba(80,40,80,.12),0 1px 0 #fff;font-size:13.5px;line-height:1.45;white-space:nowrap}
@@ -88,8 +87,8 @@ a:focus-visible,button:focus-visible{outline:4px solid var(--ink);outline-offset
 .links a:active,.socials a:active{transform:scale(.98)}
 footer{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--ink2)}
 .motion{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.42);color:var(--ink);font:800 14px Nunito,system-ui,sans-serif;cursor:pointer}
-body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body.still .bun,body.still .bun .ear,body.still .cap{animation:none}
-@media (prefers-reduced-motion:reduce){.ghost,.stk,.card,.card::before,.bun,.bun .ear,.cap{animation:none}.links a{transition:none}}
+body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body.still .bun,body.still .bun .ear{animation:none}
+@media (prefers-reduced-motion:reduce){.ghost,.stk,.card,.card::before,.bun,.bun .ear{animation:none}.links a{transition:none}}
 @media (max-width:359px){.links a{font-size:16px}.socials{gap:10px}}
 </style>
 </head>
@@ -113,9 +112,6 @@ body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body
 </svg>
 <svg class="deco ghost g1" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
 <svg class="deco ghost g2" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
-<svg class="deco ghost g3" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
-<svg class="stk k1" viewBox="0 0 40 40" aria-hidden="true"><use href="#spark"/></svg>
-<svg class="stk k2" viewBox="0 0 40 40" aria-hidden="true"><use href="#spark"/></svg>
 <svg class="stk k3" viewBox="0 0 40 40" aria-hidden="true"><use href="#spark"/></svg>
 
 <main>
@@ -231,7 +227,7 @@ body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body
     <li><a href="mailto:mariemakesmagik@gmail.com">🔮 Summon Me | Business Inquiries<small>mariemakesmagik@gmail.com</small></a></li>
   </ul>
 
-  <footer><span>⋆｡˚☾ © <span id="yr">2026</span> mariemakesmagik</span>
+  <footer><span>© <span id="yr">2026</span> mariemakesmagik</span>
     <button class="motion" id="motion" type="button" aria-pressed="false">⏸ Sparkles</button></footer>
 </main>
 
@@ -254,7 +250,7 @@ body.still .ghost,body.still .stk,body.still .card,body.still .card::before,body
     c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
     const n = Math.round(W * H / 12000);
     stars = Array.from({length: n}, () => ({x: rnd(0, W), y: rnd(0, H), r: rnd(1.2, 2.4), p: rnd(0, 6.28), s: rnd(.6, 1.6), col: starCols[Math.random() * starCols.length | 0]}));
-    glitter = Array.from({length: Math.round(n * .9)}, () => newG(true));
+    glitter = Array.from({length: Math.round(n * .45)}, () => newG(true));
   }
   function star(px, py, r, col, alpha) {
     x.globalAlpha = alpha; x.fillStyle = col; x.beginPath();
