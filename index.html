@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mariemakesmagik</title>
+<meta name="description" content="MTG but Girlypop. Lore, chaos & excessive yapping. Your new Magic bestie.">
+<meta property="og:title" content="mariemakesmagik ✨">
+<meta property="og:description" content="MTG but Girlypop 💅 Your new Magic bestie">
+<meta property="og:image" content="https://mariemakesmagik.com/marie.jpg">
+<meta name="theme-color" content="#8e86d6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sky1:#8e86d6;--sky2:#c3a3ec;--sky3:#ffc6e2;--ink:#5a2f6e;--berry:#e0559a;--frost:rgba(255,255,255,.72);--frost-b:rgba(255,255,255,.95)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;min-height:100%;color:var(--ink);font:600 16px/1.5 Quicksand,system-ui,sans-serif;background:var(--sky3);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 45%,var(--sky3) 100%)}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.moon{position:fixed;top:28px;right:clamp(18px,8vw,90px);width:64px;height:64px;border-radius:50%;
+  box-shadow:-14px 8px 0 0 #fff7d6;transform:rotate(-15deg);filter:drop-shadow(0 0 18px rgba(255,247,214,.8));z-index:0;pointer-events:none}
+.ghost{position:fixed;width:54px;z-index:1;pointer-events:none;opacity:.92;filter:drop-shadow(0 6px 10px rgba(90,47,110,.18));animation:float 7s ease-in-out infinite}
+.g1{left:5vw;top:64px}.g2{right:5vw;top:52vh;width:44px;animation-delay:-2.5s;animation-duration:8s}.g3{left:8vw;bottom:9vh;width:38px;animation-delay:-4s;animation-duration:9s}
+@keyframes float{0%,100%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(10px,-18px) rotate(5deg)}}
+main{position:relative;z-index:2;max-width:480px;margin:0 auto;padding:44px 18px 36px;text-align:center}
+.pfp{position:relative;width:132px;height:132px;margin:0 auto 14px}
+.pfp img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 4px #f7a8cf,0 10px 30px rgba(90,47,110,.3)}
+.pfp .spark{position:absolute;font-size:22px;animation:tw 2.4s ease-in-out infinite}
+.pfp .s1{top:-6px;right:-4px}.pfp .s2{bottom:4px;left:-12px;animation-delay:-1.2s;font-size:18px}
+@keyframes tw{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.6);opacity:.5}}
+h1{font:700 clamp(28px,8vw,36px)/1.05 Fredoka,Quicksand,sans-serif;margin:0 0 8px;color:#fff;
+  text-shadow:0 2px 0 var(--berry),0 0 18px rgba(255,255,255,.6);letter-spacing:.3px}
+.bio{margin:0 auto 20px;max-width:34ch;color:var(--ink);background:rgba(255,255,255,.45);border-radius:18px;padding:10px 14px;backdrop-filter:blur(6px)}
+.bio span{display:block}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.socials a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px;border-radius:999px;
+  background:var(--frost-b);color:var(--berry);font:600 17px Fredoka,sans-serif;text-decoration:none;box-shadow:0 4px 0 #f3b3d4,0 8px 18px rgba(90,47,110,.15)}
+.socials a:last-child:nth-child(odd){grid-column:1/-1}
+.socials svg{width:22px;height:22px;flex:none}
+.links{display:flex;flex-direction:column;gap:14px}
+.links a{position:relative;display:block;padding:17px 20px;border-radius:22px;background:var(--frost);border:2px solid #fff;color:var(--ink);
+  font:600 17px/1.3 Fredoka,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:0 8px 24px rgba(90,47,110,.16);transition:transform .2s,box-shadow .2s,background .2s}
+.links a small{display:block;font:600 13px Quicksand,sans-serif;color:#8d5fa3;margin-top:2px}
+.links a:hover,.links a:focus-visible{transform:translateY(-3px) scale(1.015);background:#fff;box-shadow:0 12px 30px rgba(224,85,154,.3)}
+.links a.feat{background:linear-gradient(135deg,#fff 0%,#ffe3f1 100%);border-color:#f7a8cf}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.socials a:active,.links a:active{transform:scale(.98)}
+footer{margin-top:30px;font-size:13px;color:#7b4f8f}
+@media (prefers-reduced-motion:reduce){.ghost,.pfp .spark{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="moon" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ghost" viewBox="0 0 64 72">
+      <path d="M32 4C17 4 8 15 8 30v34l7-6 7 6 6-6 4 6 4-6 6 6 7-6 7 6V30C56 15 47 4 32 4z" fill="#fff"/>
+      <path d="M32 4C47 4 56 15 56 30v34l-7-6-3 3V30C46 16 40 7 32 4z" fill="#ece6ff"/>
+      <ellipse cx="24" cy="30" rx="4" ry="5.5" fill="#5a2f6e"/><ellipse cx="40" cy="30" rx="4" ry="5.5" fill="#5a2f6e"/>
+      <circle cx="25.4" cy="28" r="1.4" fill="#fff"/><circle cx="41.4" cy="28" r="1.4" fill="#fff"/>
+      <ellipse cx="18" cy="38" rx="4" ry="2.4" fill="#ffb3d6"/><ellipse cx="46" cy="38" rx="4" ry="2.4" fill="#ffb3d6"/>
+      <path d="M28 38q4 4 8 0" stroke="#5a2f6e" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+<svg class="ghost g1" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
+<svg class="ghost g2" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
+<svg class="ghost g3" viewBox="0 0 64 72" aria-hidden="true"><use href="#ghost"/></svg>
+<main>
+  <div class="pfp">
+    <img src="marie.jpg" alt="Marie, smiling with her chin on her hand" width="132" height="132">
+    <span class="spark s1" aria-hidden="true">✨</span><span class="spark s2" aria-hidden="true">⭐</span>
+  </div>
+  <h1>mariemakesmagik</h1>
+  <p class="bio">
+    <span>💅 MTG but Girlypop 💅</span>
+    <span>🎀 Lore, chaos &amp; excessive yapping 🎀</span>
+    <span>🌙 Your new Magic bestie ⋆｡˚✧</span>
+  </p>
+  <nav class="socials" aria-label="Socials">
+    <a href="https://www.tiktok.com/@mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 3c.4 2.4 1.9 4 4.5 4.3v3.2c-1.7 0-3.2-.5-4.5-1.4V15a6 6 0 1 1-6-6h.5v3.3A2.8 2.8 0 1 0 12.8 15V3H16z"/></svg>TikTok</a>
+    <a href="https://instagram.com/mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Instagram</a>
+    <a href="https://www.youtube.com/@mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4.5" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>YouTube</a>
+    <a href="https://www.twitch.tv/mariemakesmagik"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3 3 7v12h5v3h3l3-3h4l4-4V3H5zm15 11-3 3h-4l-3 3v-3H6V5h14v9zM11 8h2v5h-2zm5 0h2v5h-2z"/></svg>Twitch</a>
+  </nav>
+  <div class="links">
+    <a class="feat" href="https://www.twitch.tv/mariemakesmagik">🎮 Watch Me Live on Twitch 👻<small>come yap with me</small></a>
+    <a href="https://moxfield.com/users/mariemakesmagik">🃏 Questionable Decklists ⭐<small>on Moxfield</small></a>
+    <a href="https://beacons.ai/mariemakesmagik/mediakit">💌 Media Kit &amp; Partnerships 🌙<small>for brands &amp; collabs</small></a>
+    <a href="https://throne.com/mariemakesmagik">🎀 Send a Little Magik ✨<small>my Throne wishlist</small></a>
+    <a href="mailto:mariemakesmagik@gmail.com">🔮 Summon Me | Business Inquiries<small>mariemakesmagik@gmail.com</small></a>
+  </div>
+  <footer>made with magik ⋆｡˚☾ © <span id="yr">2026</span> mariemakesmagik</footer>
+</main>
+<script>
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const c = document.getElementById('sky'), x = c.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const glitterCols = ['#ffffff','#ffd6ec','#fff3b0','#e9dcff','#bff0ff'];
+  let W, H, dpr, stars = [], glitter = [];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = c.clientWidth; H = c.clientHeight;
+    c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(W * H / 6000);
+    stars = Array.from({length: n}, () => ({x: rnd(0, W), y: rnd(0, H * .75), r: rnd(.5, 1.8), p: rnd(0, 6.28), s: rnd(.6, 1.8), big: Math.random() < .08}));
+    glitter = Array.from({length: Math.round(n / 2.5)}, () => newG(true));
+  }
+  function newG(any) {
+    return {x: rnd(0, W), y: any ? rnd(0, H) : -10, vy: rnd(.25, .8), vx: rnd(-.25, .25), r: rnd(1, 2.6), a: rnd(0, 6.28), col: glitterCols[Math.random() * glitterCols.length | 0]};
+  }
+  function sparkle(px, py, r, alpha) {
+    x.globalAlpha = alpha; x.fillStyle = '#fff';
+    x.beginPath();
+    x.moveTo(px, py - r * 3); x.quadraticCurveTo(px, py, px + r * 3, py);
+    x.quadraticCurveTo(px, py, px, py + r * 3); x.quadraticCurveTo(px, py, px - r * 3, py);
+    x.quadraticCurveTo(px, py, px, py - r * 3); x.fill();
+  }
+  function frame(t) {
+    x.clearRect(0, 0, W, H);
+    for (const s of stars) {
+      const tw = reduce ? .8 : .45 + .55 * Math.abs(Math.sin(s.p + t / 1000 * s.s));
+      if (s.big) sparkle(s.x, s.y, s.r, tw);
+      else { x.globalAlpha = tw; x.fillStyle = '#fff'; x.beginPath(); x.arc(s.x, s.y, s.r, 0, 6.29); x.fill(); }
+    }
+    for (const g of glitter) {
+      if (!reduce) { g.y += g.vy; g.x += g.vx + Math.sin(t / 900 + g.a) * .2; g.a += .03; }
+      if (g.y > H + 10) Object.assign(g, newG(false));
+      x.globalAlpha = .55 + .45 * Math.abs(Math.sin(g.a * 2));
+      x.fillStyle = g.col;
+      x.save(); x.translate(g.x, g.y); x.rotate(g.a);
+      x.fillRect(-g.r, -g.r / 2, g.r * 2, g.r);
+      x.restore();
+    }
+    x.globalAlpha = 1;
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  const skyRO = new ResizeObserver(() => { size(); if (reduce) frame(0); });
+  skyRO.observe(c);
+  size();
+  requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
